@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Monthly Activity Report</title>
+</head>
+
+<body style="margin:0; padding:35px 15px; background-color:#EFECF8; font-family:Arial,Helvetica,sans-serif; color:#313643;">
+
+    <div style="max-width:650px; margin:0 auto; background-color:#FFFFFF; border-radius:12px; overflow:hidden;">
+
+        <!-- Header -->
+        <div style="background-color:#79416F; padding:32px 35px;">
+            <p style="margin:0 0 10px; color:#D5B1CF; font-size:11px; font-weight:bold; letter-spacing:2px; text-transform:uppercase;">
+                TMS | ADMINISTRATION
+            </p>
+
+            <h1 style="margin:0; color:#FFFFFF; font-size:25px; font-weight:700;">
+                Monthly Activity Report
+            </h1>
+
+            <p style="margin:10px 0 0; color:#F1DDED; font-size:14px;">
+                Trekking Management System
+            </p>
+        </div>
+
+        <div style="padding:32px 35px;">
+
+            <!-- Report heading -->
+            <p style="margin:0 0 7px; color:#747F99; font-size:12px; font-weight:bold; letter-spacing:1px; text-transform:uppercase;">
+                Monthly overview
+            </p>
+
+            <h2 style="margin:0; color:#79416F; font-size:23px;">
+                {{ report_month }}
+            </h2>
+
+            <p style="margin:12px 0 25px; color:#5D667D; font-size:14px; line-height:1.6;">
+                Here's a summary of the trekking activities and participation recorded during the month.
+            </p>
+
+            <!-- Statistics -->
+            <table width="100%" cellspacing="0" cellpadding="0" style="border-collapse:separate; border-spacing:10px 0;">
+                <tr>
+                    <td width="50%" valign="top" style="background-color:#EFECF8; border:1px solid #D8D2EE; border-radius:9px; padding:22px 18px;">
+                        <p style="margin:0 0 12px; color:#5D667D; font-size:12px; font-weight:bold; text-transform:uppercase; letter-spacing:0.5px;">
+                            Treks Conducted
+                        </p>
+
+                        <h1 style="margin:0; color:#79416F; font-size:34px;">
+                            {{ total_treks }}
+                        </h1>
+
+                        <div style="margin-top:13px; width:35px; height:3px; background-color:#B16FA6;"></div>
+                    </td>
+
+                    <td width="50%" valign="top" style="background-color:#EEF5F7; border:1px solid #D3E4EA; border-radius:9px; padding:22px 18px;">
+                        <p style="margin:0 0 12px; color:#5D667D; font-size:12px; font-weight:bold; text-transform:uppercase; letter-spacing:0.5px;">
+                            Users Participated
+                        </p>
+
+                        <h1 style="margin:0; color:#2D5564; font-size:34px;">
+                            {{ total_users }}
+                        </h1>
+
+                        <div style="margin-top:13px; width:35px; height:3px; background-color:#4C91AB;"></div>
+                    </td>
+                </tr>
+            </table>
+
+            <!-- Popular Treks -->
+            <div style="margin-top:35px;">
+                <p style="margin:0 0 7px; color:#DCA20F; font-size:11px; font-weight:bold; letter-spacing:1px; text-transform:uppercase;">
+                    Highlights
+                </p>
+
+                <h3 style="margin:0 0 16px; color:#79416F; font-size:19px;">
+                    Popular Treks
+                </h3>
+            </div>
+
+            {% if popular_treks %}
+
+            <table width="100%" cellspacing="0" cellpadding="0" style="border-collapse:collapse;">
+
+                <tr style="background-color:#79416F;">
+                    <th style="padding:13px 14px; color:#FFFFFF; font-size:12px; text-align:left; font-weight:bold;">
+                        TREK NAME
+                    </th>
+                    <th style="padding:13px 14px; color:#FFFFFF; font-size:12px; text-align:center; font-weight:bold;">
+                        PARTICIPANTS
+                    </th>
+                </tr>
+
+                {% for trek in popular_treks %}
+                <tr style="background-color:#FFFFFF;">
+                    <td style="padding:14px; border-bottom:1px solid #E8E3F0; color:#313643; font-size:13px;">
+                        {{ trek.name }}
+                    </td>
+
+                    <td style="padding:14px; border-bottom:1px solid #E8E3F0; color:#2D5564; font-size:13px; font-weight:bold; text-align:center;">
+                        {{ trek.participants }}
+                    </td>
+                </tr>
+                {% endfor %}
+
+            </table>
+
+            {% else %}
+
+            <div style="padding:18px; background-color:#EFECF8; border-left:3px solid #B16FA6; border-radius:4px;">
+                <p style="margin:0; color:#5D667D; font-size:13px; line-height:1.6;">
+                    No completed treks were recorded during this month.
+                </p>
+            </div>
+
+            {% endif %}
+
+            <!-- Footer -->
+            <div style="margin-top:35px; padding-top:20px; border-top:1px solid #E8E3F0;">
+                <p style="margin:0; color:#747F99; font-size:12px; line-height:1.6;">
+                    This report was automatically generated by the
+                    <strong style="color:#79416F;">Trekking Management System.</strong>
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

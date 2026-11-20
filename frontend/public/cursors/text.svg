@@ -1,0 +1,8 @@
+<svg width="13" height="24" viewBox="0 0 13 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.125 4.125H7.625V19.875H11.125V22.5H1.5V19.875H5V4.125H1.5V1.5H11.125V4.125Z" fill="white"/>
+<mask id="stroke0_140_130" maskUnits="userSpaceOnUse" x="-0.5" y="-0.5" width="14" height="25" fill="black">
+<rect fill="white" x="-0.5" y="-0.5" width="14" height="25"/>
+<path d="M11.125 4.125H7.625V19.875H11.125V22.5H1.5V19.875H5V4.125H1.5V1.5H11.125V4.125Z"/>
+</mask>
+<path d="M11.125 4.125H7.625V19.875H11.125V22.5H1.5V19.875H5V4.125H1.5V1.5H11.125V4.125Z" stroke-width="3" stroke-linejoin="round" stroke="#79416F" mask="url(#stroke0_140_130)"/>
+</svg>

@@ -1,0 +1,77 @@
+# ********************
+# Python
+# ********************
+
+# Python Cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv-wsl/
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.*
+
+# ********************
+# Flask
+# ********************
+
+instance/
+*.log
+
+# ********************
+# SQLite
+# ********************
+
+*.db
+*.sqlite
+*.sqlite3
+
+# ********************
+# Vue / Node
+# ********************
+
+node_modules/
+dist/
+.nuxt/
+.npm/
+*.local
+
+# ********************
+# Redis
+# ********************
+
+dump.rdb
+*.rdb
+
+# ********************
+# IDE / Editor
+# ********************
+
+.vscode/
+.idea/
+
+# ********************
+# OS
+# ********************
+
+.DS_Store
+Thumbs.db
+
+# Other files
+/other
+/frontend/node_modules/
+/frontend/src/assets/color-theme.svg
+/backend/temp.py
+
+/backend/test_email.py
+/backend/manual_monthly_report.py
+
+# Celery Beat
+celerybeat-schedule*

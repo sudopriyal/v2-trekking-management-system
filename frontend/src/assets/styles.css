@@ -1,0 +1,657 @@
+/* Fonts */
+
+/* "Montserrat", sans serif */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* "Archivo Black", sans-serif */
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+/* "Bebas Neue", sans-serif */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+/* "Anton", sans-serif */
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+/* "Space Grotesk", sans-serif */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+/* "League Spartan", sans-serif */
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+
+/* "Pathway Extreme", sans-serif */
+@import url('https://fonts.googleapis.com/css2?family=Pathway+Extreme:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap');
+
+/* "Dosis", sans-serif */
+@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap');
+
+:root{
+    --primary1: #79416F;
+    --primary2: #9A538E;
+    --primary3: #B16FA6;
+    --primary4: #C390BA;
+    --primary5: #D5B1CF;
+    --primary6: rgba(213, 177, 207, 0.6);
+
+    --accent1: #DCA20F;
+    --accent2: #F1B92D;
+    --accent3: #F4C95D;
+    --accent4: #F7D98D;
+    --accent5: #FAE9BD;
+    --accent6: rgba(250, 233, 189, 0.6);
+
+    --support1: #2D5564;
+    --support2: #3C7388;
+    --support3: #4C91AB;
+    --support4: #6CA7BE;
+    --support5: #90BDCD;
+    --support6: rgba(144, 189, 205, 0.6);
+
+    --bg1: #B7ADE0;
+    --bg2: #D8D2EE;
+    --bg3: #EFECF8;
+
+    --text-primary1: #1C1E25;
+    --text-primary2: #313643;
+    --text-primary3: #474E60;
+    --text-primary4: #5D667D;
+    --text-primary5: #747F99;
+
+    --red-strong: #B71C1C;
+    --red-light: #ffeaea;    
+
+    --orange-strong: #E99520;
+    --orange-light: #FEF7E6;
+
+    --green-strong: #209447;
+    --green-light: #EBF8EF;
+
+    --white: #FFF;
+}
+
+/* Default */
+* {
+    cursor: url('/cursors/cursor.svg') 4 4, auto;
+}
+
+/* Vue Router links */
+.router-link,
+.router-link *,
+a,
+a *,
+button,
+button *,
+[role="button"],
+[role="button"] * {
+    cursor: url('/cursors/pointer.svg') 4 0, pointer !important;
+}
+
+/* Text */
+input,
+textarea,
+[contenteditable="true"] {
+    cursor: url('/cursors/text.svg') 16 16, text !important;
+}
+
+body{
+    margin: 0;
+    padding-top: 70px; /* Navbar */
+    padding-bottom: 80px; /* footer */
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at 0% 50%,
+            var(--primary6) 0%,
+            transparent 60%
+        ),
+        radial-gradient(
+            circle at 100% 0%,
+            var(--accent6) 0%,
+            transparent 50%
+        ),
+        radial-gradient(
+            circle at 100% 100%,
+            var(--support6) 0%,
+            transparent 70%
+        ),
+        #ffffff;
+}
+
+.text-color-primary1{
+    color: var(--primary1) !important;
+}
+.text-color-primary2{
+    color: var(--primary2) !important;
+}
+.text-color-primary3{
+    color: var(--primary3) !important;
+}
+.text-color-primary4{
+    color: var(--primary4) !important;
+}
+.text-color-primary5{
+    color: var(--primary5) !important;
+}
+
+.text-color-accent1{
+    color: var(--accent1) !important;
+}
+.text-color-accent2{
+    color: var(--accent2) !important;
+}
+.text-color-accent3{
+    color: var(--accent3) !important;
+}
+.text-color-accent4{
+    color: var(--accent4) !important;
+}
+.text-color-accent5{
+    color: var(--accent5) !important;
+}
+
+.text-color-support1{
+    color: var(--support1) !important;
+}
+.text-color-support2{
+    color: var(--support2) !important;
+}
+.text-color-support3{
+    color: var(--support3) !important;
+}
+.text-color-support4{
+    color: var(--support4) !important;
+}
+.text-color-support5{
+    color: var(--support5) !important;
+}
+
+.background-color-bg1{
+    background-color: var(--bg1) !important;
+}
+.background-color-bg2{
+    background-color: var(--bg2) !important;
+}
+.background-color-bg3{
+    background-color: var(--bg3) !important;
+}
+
+.text-color-text-primary1{
+    color: var(--text-primary1) !important;   
+}
+.text-color-text-primary2{
+    color: var(--text-primary2) !important;   
+}
+.text-color-text-primary3{
+    color: var(--text-primary3) !important;   
+}
+.text-color-text-primary4{
+    color: var(--text-primary4) !important;   
+}
+.text-color-text-primary5{
+    color: var(--text-primary5) !important;
+}
+
+.text-color-red-strong{
+    color: var(--red-strong) !important;
+}
+.text-color-red-light{
+    color: var(--red-light) !important;
+}
+
+.text-color-orange-strong{
+    color: var(--orange-strong) !important;
+}
+.text-color-orange-light{
+    color: var(--orange-light) !important;
+}
+
+.text-color-green-strong{
+    color: var(--green-strong) !important;
+}
+.text-color-green-light{
+    color: var(--green-light) !important;
+}
+
+.text-color-white{
+    color: var(--white) !important;
+}
+
+.background-color-primary6{
+    background-color: var(--primary6) !important;
+}
+
+.background-green-light{
+    background-color: var(--green-light) !important;
+}
+
+.background-orange-light{
+    background-color: var(--orange-light) !important;
+}
+
+.background-red-light{
+    background-color: var(--red-light) !important;
+}
+
+.text-bold{
+    font-weight: bold !important;
+}
+
+/* only centers horizontally and works properly when the element has a constrained width/max-width */
+.center-element{
+    margin: 0 auto !important;
+}
+
+.center-text{
+    text-align: center !important;
+}
+
+/* abs-center is for an element you specifically want positioned at the center of its containing block. */
+.abs-center {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+}
+
+.flex-center{
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.flex-column{
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.flex-row{
+    display: flex !important;
+    flex-direction: row !important;
+}
+
+.display-block{
+    display: block !important;
+}
+
+/* Fonts */
+
+/* "Montserrat", sans serif */
+.font-montserrat{
+    font-family: "Montserrat", sans-serif !important;
+}
+
+/* "Archivo Black", sans-serif */
+.font-archivo-black{
+    font-family: "Archivo Black", sans-serif !important;
+}
+
+/* "Bebas Neue", sans-serif */
+.font-bebas-neue{
+    font-family: "Bebas Neue", sans-serif !important;
+}
+
+/* "Anton", sans-serif */
+.font-anton{
+    font-family: "Anton", sans-serif !important;
+}
+
+/* "Space Grotesk", sans-serif */
+.font-space-grotesk{
+    font-family: "Space Grotesk", sans-serif !important;
+}
+
+/* "League Spartan", sans-serif */
+.font-league-spartan{
+    font-family: "League Spartan", sans-serif !important;
+}
+
+/* "Pathway Extreme", sans-serif */
+.font-pathway-extreme{
+    font-family: "Pathway Extreme", sans-serif !important;
+}
+
+/* "Dosis", sans-serif */
+.font-dosis{
+    font-family: "Dosis", sans-serif !important;
+}
+
+.three-gradient-text {
+    background: linear-gradient(
+        90deg,
+        var(--primary3),
+        var(--accent2),
+        var(--support3)
+    ) !important;
+
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+
+    -webkit-text-fill-color: transparent !important;
+}
+
+.primary-support-gradient-text {
+    background: linear-gradient(
+        90deg,
+        var(--primary3),
+        var(--support3)
+    ) !important;
+
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+
+    -webkit-text-fill-color: transparent !important;
+}
+
+.support-primary-gradient-text {
+    background: linear-gradient(
+        90deg,
+        var(--support3),
+        var(--primary3)
+    ) !important;
+
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+
+    -webkit-text-fill-color: transparent !important;
+}
+
+.background-support-gradient{
+    background: linear-gradient(
+        45deg,
+        var(--support1),
+        var(--support3)
+    ) !important;
+}
+
+.two-gradient-background{
+    background: linear-gradient(
+        135deg,
+        var(--support3),
+        var(--primary2)
+    ) !important;
+}
+
+.light-box-shadow {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   Reusable Data Tables
+   ========================= */
+
+.data-table-container {
+    margin-top: 1.5rem;
+    width: 100%;
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+
+    background: rgba(255, 255, 255, 0.85);
+
+    border-radius: 2rem;
+    overflow: hidden;
+}
+
+.data-table thead th {
+    padding: 1.2rem 1.5rem;
+    text-align: left;
+
+    color: var(--primary3);
+    border-bottom: 1.5px solid var(--primary4);
+
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.data-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.data-table tbody tr:hover {
+    background: rgba(0, 0, 0, 0.04);
+}
+
+.data-table tbody td {
+    padding: 1.25rem 1.5rem;
+
+    color: var(--text-primary4);
+    border-bottom: 1.5px solid var(--primary6);
+
+    vertical-align: middle;
+}
+
+.data-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.data-table td strong {
+    display: block;
+    color: var(--primary1);
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.data-table td span {
+    display: block;
+    margin-top: 3px;
+    color: var(--text-primary4);
+    font-size: 14px;
+}
+
+.no-data {
+    margin-top: 1rem;
+    padding: 2rem;
+
+    text-align: center;
+
+    color: var(--text-primary4);
+}
+
+/* Hidden Inputs  */
+
+.hidden-inputs{
+    margin-top: 1rem;
+    gap: 1rem;
+}
+
+.hidden-input{
+    padding: 5px 15px;
+    font-weight: 600;
+    color: var(--support1);
+    border-radius: 1rem;
+    background: rgba(255, 255, 255,0.5);
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.3);
+    transition: 
+        background 0.25s ease,
+        color 0.25s ease;
+}
+
+.hidden-input:hover{
+    cursor: pointer;
+    background: linear-gradient(
+        90deg,
+        var(--support4),
+        var(--primary4)
+    );
+    color: white;
+}
+
+.hidden-input.active {
+    background: linear-gradient(
+        90deg,
+        var(--support3),
+        var(--primary3)
+    );
+    color: white;
+}
+
+/* Manage Pages Heading and Text */
+
+.dashboard-heading {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--primary1);
+}
+
+.dashboard-text {
+    margin-top: 6px;
+    font-size: 15px;
+    color: var(--text-primary4);
+    font-weight: 400;
+}
+
+/* Status column */
+
+.status {
+    display: inline-block !important;
+    padding: 7px 16px;
+    border-radius: 2rem;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+/* View */
+
+.view-link {
+    color: var(--primary3);
+    text-decoration: none;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.view-link:hover {
+    color: var(--accent3);
+}
+
+/* Gradient border */
+
+.gradient-border {
+    position: relative;
+    border: none;
+}
+
+.gradient-border::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    padding: 2px;
+    border-radius: inherit;
+
+    background: linear-gradient(
+        45deg,
+        var(--primary3),
+        var(--accent2),
+        var(--support3)
+    );
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    pointer-events: none;
+}
+
+/* Form Text Inputs */
+
+.text-input {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 6px 8px;
+
+    border: none;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom: 1px solid var(--primary4);
+
+    outline: none;
+
+    background-color: #FFFFFF50;
+
+    color: var(--text-primary1);
+    font-size: 16px;
+
+    transition: border-width 0.15s ease, background-color 0.15s ease;
+}
+
+.text-input:focus {
+    border-bottom: 2px solid var(--primary3);
+    background-color: rgb(255 255 255 / 45%);
+    font-weight: 600;
+}
+
+.text-input::placeholder {
+    color: var(--text-primary4);
+    opacity: 0.8;
+}
+
+
+/* Back Button */
+
+.back-button{
+    margin-bottom: 1rem;
+    margin-left: 1rem;
+    padding: 0.5rem 1rem;
+
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 0px 8px rgba(0, 0, 0, 0.08);
+
+    color: var(--primary2);
+
+    font-family: inherit;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: transform 0.25s ease;
+}
+
+.back-button:hover {
+    transform: translateY(-2px);
+}
+
+/* Reusable Search Bar */
+
+.search-input {
+    width: 100%;
+    padding: 12px 18px;
+    border: 1.5px solid var(--primary4);
+    border-radius: 2rem;
+    outline: none;
+    font-family: inherit;
+    font-size: 15px;
+    color: var(--text-primary4);
+    background: white;
+    transition: 0.2s ease;
+}
+
+.search-input:focus {
+    border-color: var(--primary2);
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.05);
+}
