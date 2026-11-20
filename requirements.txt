@@ -6,4 +6,5 @@ celery
 Flask-Mail
 python-dotenv
 psycopg2-binary
+Flask-Caching
 gunicorn
