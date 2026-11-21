@@ -2,6 +2,10 @@
 
 A role-based web application built using Flask and Vue.js that allows administrators, staff, and trekkers to efficiently manage treks, bookings, and participant records.
 
+# Live Demo
+Link: [Priyal Patel - Trekking Management System © 2026](https://v2-trekking-management-system.netlify.app/)
+(Celery Worker not integrated)
+
 ## Technologies Used
 
 - Flask
