@@ -26,7 +26,7 @@ Link: [Priyal Patel - Trekking Management System © 2026](https://v2-trekking-ma
 1. Clone the repository.
 
 ```bash
-git clone https://github.com/24f2005691/v2-trekking-management-system
+git clone https://github.com/sudopriyal/v2-trekking-management-system
 cd v2-trekking-management-system
 ```
 
