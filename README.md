@@ -13,7 +13,6 @@ Link: [Priyal Patel - Trekking Management System © 2026](https://v2-trekking-ma
 - SQLite
 - HTML
 - CSS
-- Bootstrap
 - JavaScript
 - Vue.js
 - Redis
